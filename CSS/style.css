@@ -1,0 +1,188 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    padding: 20px;
+    background-image: url('../Imagenes/Fondo.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 30px 40px 30px 80px;
+    border-radius: 20px;
+    background: linear-gradient(140deg, rgba(210, 246, 224, 0.108), rgba(29, 102, 12, 0.108));
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    box-shadow: -0.5px -0.5px 2px rgba(210, 246, 224, 0.8), 1.5px 1.5px 1px rgba(29, 102, 12, 0.8);
+    max-width: 800px;
+    width: 100%;
+    position: relative;
+}
+
+.card img {
+    width: 25%;
+    max-width: 180px;
+    min-width: 120px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    position: absolute;
+    left: -8%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.info-scrollable {
+    max-height: 90vh;
+    overflow-y: auto;
+    padding-right: 15px;
+    scrollbar-width: thin;
+    scrollbar-color: #5A944D rgba(0,0,0,0.2);
+}
+
+.info-scrollable::-webkit-scrollbar {
+    width: 8px;
+}
+.info-scrollable::-webkit-scrollbar-track {
+    background: rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+.info-scrollable::-webkit-scrollbar-thumb {
+    background-color: #5A944D;
+    border-radius: 10px;
+    border: 2px solid transparent;
+}
+
+.info {
+    color: white;
+    flex: 1;
+    margin-left: 150px;
+}
+
+.info h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(1.5rem, 4vw, 2.2rem);
+    margin: 0 0 10px;
+    background-color: #f1f1f1;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.info h2 {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    margin: 0 0 15px;
+    font-weight: 600;
+    color: #f1f1f1;
+}
+
+.info h3 {
+    font-size: clamp(1rem, 2.5vw, 1.2rem);
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #d8d8d8;
+}
+
+.contact-info {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+    font-size: clamp(0.85rem, 2.2vw, 1rem);
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+/* Estilos para los íconos de Font Awesome */
+.contact-info i {
+    margin-right: 10px;
+    font-size: 1.2em;
+    color: #8BC34A;
+}
+
+.contact-info a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+.contact-info a:hover {
+    color: #5A944D;
+}
+
+.info p {
+    font-size: clamp(0.9rem, 2.2vw, 1rem);
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.skills {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Estilos para los íconos de Font Awesome en las habilidades */
+.skills i {
+    font-size: 1.5em;
+    color: white;
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    border-radius: 50%;
+    transition: 0.3s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.skills i:hover {
+    background: rgba(255,255,255,0.4);
+    transform: scale(1.2);
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        padding: 20px; 
+        max-height: 95vh;
+        overflow-y: auto;
+    }
+
+    .card img {
+        position: static;
+        transform: none;
+        width: 60%;
+        max-width: 200px;
+        margin: 0 auto 20px;
+    }
+
+    .info-scrollable {
+        max-height: none;
+        overflow-y: visible;
+        padding-right: 0;
+    }
+
+    .info {
+        margin-left: 0;
+        text-align: center;
+        padding: 0 15px;
+    }
+    
+    .contact-info p {
+        justify-content: center;
+    }
+
+    .skills {
+        justify-content: center;
+    }
+}
